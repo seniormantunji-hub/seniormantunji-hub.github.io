@@ -1,4 +1,4 @@
-# David Olatunji Somoye: Portfolio
+# Olatunji Somoye: Portfolio
 
 Static site (HTML, CSS, vanilla JS). No build step. Open `index.html` in a browser to preview.
 
