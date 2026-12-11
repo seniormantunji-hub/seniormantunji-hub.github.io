@@ -308,3 +308,38 @@ body::before {
 }
 .chip svg { width: 16px; height: 16px; color: var(--gold); }
 .chip:hover { border-color: var(--gold); background: rgba(232, 182, 90, .08); }
+
+/* ---------- Toolkit groups ---------- */
+.toolgrid { display: grid; gap: 1.25rem; }
+@media (min-width: 760px) { .toolgrid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .toolgrid { grid-template-columns: repeat(3, 1fr); } }
+.toolgroup {
+  position: relative; overflow: hidden; padding: 1.75rem; border-radius: var(--radius);
+  background: linear-gradient(180deg, #1a1f2a, var(--surface)); border: 1px solid var(--line);
+  transition: border-color .3s, transform .3s;
+}
+.toolgroup:hover { border-color: rgba(232, 182, 90, .55); transform: translateY(-4px); }
+.toolgroup::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(232, 182, 90, .1), transparent 60%);
+}
+.toolgroup:hover::after { opacity: 1; }
+.toolgroup__head { display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 1.3rem; }
+.toolgroup__icon {
+  flex: none; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 14px;
+  font-size: 1.2rem; color: var(--gold); background: rgba(232, 182, 90, .1); border: 1px solid rgba(232, 182, 90, .35);
+}
+.toolgroup h3 { margin: .1rem 0 .25rem; }
+.toolgroup p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.tools { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.tools li {
+  display: inline-flex; align-items: center; gap: .5em; padding: .35em .8em .35em .35em; border-radius: 99px;
+  font-size: .85rem; font-weight: 500; background: rgba(255, 255, 255, .035); border: 1px solid var(--line);
+  transition: border-color .2s, background .2s, transform .2s;
+}
+.tools li:hover { border-color: var(--c, var(--gold)); transform: translateY(-2px); }
+.tools i {
+  font-style: normal; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%;
+  font-size: .72rem; font-weight: 700; color: #0c0e13; background: var(--c, var(--gold));
+}
+

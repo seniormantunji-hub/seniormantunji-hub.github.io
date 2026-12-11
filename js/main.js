@@ -51,7 +51,7 @@ audios.forEach((audio) => {
 });
 
 // Spotlight that follows the cursor on cards
-document.querySelectorAll(".card, .result").forEach((el) => {
+document.querySelectorAll(".card, .result, .toolgroup").forEach((el) => {
   el.addEventListener("pointermove", (e) => {
     const r = el.getBoundingClientRect();
     el.style.setProperty("--mx", `${e.clientX - r.left}px`);
