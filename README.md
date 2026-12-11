@@ -1,4 +1,4 @@
-# Somoye Olatunji: Portfolio
+# David Olatunji Somoye: Portfolio
 
 Static site (HTML, CSS, vanilla JS). No build step. Open `index.html` in a browser to preview.
 
@@ -15,7 +15,7 @@ Keep the same file names in `/assets` and the site picks them up automatically:
 Need more demos? Copy a `<figure class="demo">` block in `index.html` and point it to `voice-5.mp3`.
 
 ## Fill in the blanks
-Search `index.html` for `[EDIT]`: dates, stats, testimonials, project titles and your live URL.
+Search `index.html` for `[EDIT]`: voice demo titles and your photo.
 
 ## Deploy updates
 ```bash
