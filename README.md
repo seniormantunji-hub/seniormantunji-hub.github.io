@@ -2,7 +2,7 @@
 
 Static site (HTML, CSS, vanilla JS). No build step. Open `index.html` in a browser to preview.
 
-## Swap in your Canva exports
+## Swap in your own files
 Keep the same file names in `/assets` and the site picks them up automatically:
 
 | File | What it is | Suggested size |
@@ -10,10 +10,9 @@ Keep the same file names in `/assets` and the site picks them up automatically:
 | `profile.png` | Your photo (hero) | 800×800, square |
 | `og-image.png` | Link preview image (WhatsApp, X, LinkedIn) | 1200×630 |
 | `favicon.png` | Browser tab icon | 64×64 |
-| `work-1.mp4` … `work-4.mp4` | Motion graphics videos | 16:9, under 5 MB each |
-| `work-1.png` … `work-4.png` | Cover frame shown before play | 1280×720 |
+| `voice-1.mp3` … `voice-4.mp3` | Voice over demos | MP3, 30–90 seconds each |
 
-Need more projects? Copy a `<figure class="work">` block in `index.html` and point it to `work-5.mp4` / `work-5.png`.
+Need more demos? Copy a `<figure class="demo">` block in `index.html` and point it to `voice-5.mp3`.
 
 ## Fill in the blanks
 Search `index.html` for `[EDIT]`: dates, stats, testimonials, project titles and your live URL.

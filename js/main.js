@@ -38,25 +38,16 @@ if ("IntersectionObserver" in window) {
   items.forEach((el) => el.classList.add("is-visible"));
 }
 
-// Work videos: tap to play/pause, pause when scrolled away
-document.querySelectorAll(".work").forEach((card) => {
-  const video = card.querySelector("video");
-  card.addEventListener("click", () => {
-    if (video.paused) {
-      document.querySelectorAll(".work video").forEach((v) => { if (v !== video) v.pause(); });
-      video.play().catch(() => {});
-    } else {
-      video.pause();
-    }
+// Voice demos: only one plays at a time
+const audios = document.querySelectorAll(".demo audio");
+audios.forEach((audio) => {
+  const card = audio.closest(".demo");
+  audio.addEventListener("play", () => {
+    audios.forEach((a) => { if (a !== audio) a.pause(); });
+    card.classList.add("is-playing");
   });
-  video.addEventListener("play", () => card.classList.add("is-playing"));
-  video.addEventListener("pause", () => card.classList.remove("is-playing"));
+  audio.addEventListener("pause", () => card.classList.remove("is-playing"));
+  audio.addEventListener("ended", () => card.classList.remove("is-playing"));
 });
-if ("IntersectionObserver" in window) {
-  const vio = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (!e.isIntersecting) e.target.pause(); });
-  }, { threshold: 0.2 });
-  document.querySelectorAll(".work video").forEach((v) => vio.observe(v));
-}
 
 document.getElementById("year").textContent = new Date().getFullYear();

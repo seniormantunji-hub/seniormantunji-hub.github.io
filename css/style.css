@@ -151,22 +151,19 @@ p { margin: 0 0 1em; }
 .timeline__date { display: inline-block; font-size: .85rem; font-weight: 600; color: var(--pink); margin-bottom: .4rem; }
 .timeline p { color: var(--muted); margin: 0; }
 
-/* ---------- Work ---------- */
+/* ---------- Voice demos ---------- */
 .grid--work { grid-template-columns: 1fr; }
 @media (min-width: 700px) { .grid--work { grid-template-columns: repeat(2, 1fr); } }
-.work { margin: 0; border-radius: var(--radius); overflow: hidden; background: var(--card); box-shadow: var(--shadow); cursor: pointer; transition: transform .3s, box-shadow .3s; }
-.work:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
-.work video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--grad); }
-.work figcaption { padding: 1.2rem 1.5rem 1.5rem; }
-.work h3 { margin: .5rem 0 0; }
-.work { position: relative; }
-.work::after {
-  content: "▶"; position: absolute; top: calc((100% - 5.5rem) / 2); left: 50%; transform: translate(-50%, -50%);
-  width: 64px; height: 64px; display: grid; place-items: center; padding-left: 4px;
-  background: rgba(255, 255, 255, .9); color: var(--violet); border-radius: 50%; font-size: 1.3rem;
-  box-shadow: var(--shadow-lg); transition: opacity .3s; pointer-events: none;
+.demo {
+  margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 1rem 1.2rem; align-items: center;
+  background: var(--card); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow);
+  transition: transform .3s, box-shadow .3s;
 }
-.work.is-playing::after { opacity: 0; }
+.demo:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.demo.is-playing { box-shadow: 0 0 0 3px var(--violet), var(--shadow-lg); }
+.demo__icon { width: 64px; height: 64px; display: grid; place-items: center; font-size: 1.8rem; border-radius: 20px; background: var(--grad); }
+.demo h3 { margin: .5rem 0 0; }
+.demo audio { grid-column: 1 / -1; width: 100%; height: 44px; }
 .tag { font-size: .78rem; font-weight: 600; color: var(--violet); background: var(--tint); padding: .3em .8em; border-radius: 99px; }
 
 /* ---------- Testimonials ---------- */
