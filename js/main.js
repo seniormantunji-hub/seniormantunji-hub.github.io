@@ -239,8 +239,8 @@
     const src = track.dataset.src;
     if (!btn || !src) return;
 
-    const audio = new Audio();
-    audio.preload = "none";
+    const audio = new Audio(src);
+    audio.preload = "metadata";
 
     audio.addEventListener("timeupdate", () => {
       if (!audio.duration || !progress) return;
@@ -252,13 +252,13 @@
     audio.addEventListener("error", () => {
       track.classList.remove("is-playing");
       if (note) {
-        note.textContent = `Demo file not uploaded yet — add ${src} to enable playback.`;
+        note.textContent = `Could not load ${src}.`;
       }
       activeAudio = null;
       activeTrack = null;
     });
 
-    btn.addEventListener("click", async () => {
+    btn.addEventListener("click", () => {
       if (activeTrack === track && activeAudio && !activeAudio.paused) {
         stopActive();
         return;
@@ -266,19 +266,17 @@
       stopActive();
       if (voVideo && !voVideo.paused) voVideo.pause();
       if (note) note.textContent = "";
-      if (!audio.src) audio.src = src;
       activeAudio = audio;
       activeTrack = track;
       track.classList.add("is-playing");
-      try {
-        await audio.play();
-      } catch {
-        track.classList.remove("is-playing");
-        if (note) {
-          note.textContent = `Demo file not uploaded yet — add ${src} to enable playback.`;
-        }
-        activeAudio = null;
-        activeTrack = null;
+      const playPromise = audio.play();
+      if (playPromise && typeof playPromise.catch === "function") {
+        playPromise.catch((err) => {
+          track.classList.remove("is-playing");
+          if (note) note.textContent = `Playback blocked: ${err?.message || "tap again to play"}`;
+          activeAudio = null;
+          activeTrack = null;
+        });
       }
     });
 
@@ -305,8 +303,10 @@
     });
   }
 
-  // ---------- Scroll Reveal ----------
+  // ---------- Scroll Reveal (with hash-jump & safety fallback) ----------
   const reveals = document.querySelectorAll(".reveal");
+  const showAllReveals = () => reveals.forEach((el) => el.classList.add("is-visible"));
+
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver(
       (entries) => {
@@ -317,14 +317,17 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: "0px 0px -30px 0px" }
+      { threshold: 0.01, rootMargin: "0px" }
     );
     reveals.forEach((el, i) => {
-      el.style.transitionDelay = `${(i % 3) * 60}ms`;
+      el.style.transitionDelay = `${(i % 3) * 50}ms`;
       io.observe(el);
     });
+    window.addEventListener("hashchange", showAllReveals);
+    if (window.location.hash) showAllReveals();
+    setTimeout(showAllReveals, 1200);
   } else {
-    reveals.forEach((el) => el.classList.add("is-visible"));
+    showAllReveals();
   }
 
   // ---------- Subtle Metric Count-Up ----------
