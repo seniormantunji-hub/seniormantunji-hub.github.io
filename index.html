@@ -3,30 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Olatunji Somoye | Remote Operations Manager &amp; Voice Over Artist</title>
-  <meta name="description" content="Olatunji Somoye (Tunji): remote operations manager with 7+ years building and running operations. Former COO at Shortlets.ng and GM at LSHomes NG. Admin operations for US clients, voice over and motion graphics. Based in Lagos, working US and UK/EU hours.">
+  <title>Olatunji Somoye — Remote Operations Manager &amp; Former COO</title>
+  <meta name="description" content="Olatunji Somoye (Tunji): Remote Operations Manager with 7+ years building the systems teams run on. Former COO at Shortlets.ng, GM at LSHomes NG, and US executive operations specialist. Based in Lagos, working US Eastern &amp; UK/EU hours.">
   <meta name="author" content="Olatunji Somoye">
-  <meta name="theme-color" content="#0c0e13">
+  <meta name="theme-color" content="#0b0c0e">
   <link rel="canonical" href="https://seniormantunji-hub.github.io/">
 
-  <!-- Open Graph / social preview -->
+  <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Olatunji Somoye | Remote Operations Manager">
-  <meta property="og:description" content="7+ years building the systems teams run on. Former COO, hospitality GM, admin operations for US clients, and voice over artist. Lagos-based, working US and UK/EU hours.">
-  <meta property="og:image" content="https://seniormantunji-hub.github.io/assets/og-image.png">
+  <meta property="og:title" content="Olatunji Somoye — Remote Operations Manager &amp; Former COO">
+  <meta property="og:description" content="7+ years building the systems teams run on. Former COO, hospitality GM, US executive ops, and trained voice over artist. Working US Eastern &amp; UK/EU hours.">
+  <meta property="og:image" content="https://seniormantunji-hub.github.io/assets/profile.jpg">
   <meta property="og:url" content="https://seniormantunji-hub.github.io/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@tunjiiiiiiii">
-  <meta name="twitter:title" content="Olatunji Somoye | Remote Operations Manager">
+  <meta name="twitter:title" content="Olatunji Somoye — Remote Operations Manager">
   <meta name="twitter:description" content="7+ years building the systems teams run on.">
-  <meta name="twitter:image" content="https://seniormantunji-hub.github.io/assets/og-image.png">
+  <meta name="twitter:image" content="https://seniormantunji-hub.github.io/assets/profile.jpg">
 
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=8">
-  <script>document.documentElement.classList.add("js")</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+    } catch {}
+  </script>
 
   <script type="application/ld+json">
   {
@@ -39,26 +45,35 @@
     "address": { "@type": "PostalAddress", "addressLocality": "Lagos", "addressCountry": "NG" },
     "email": "mailto:somoyeolatunji@gmail.com",
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Lagos" },
-    "knowsAbout": ["Operations management", "SOP design", "Short-term rentals", "Administrative operations", "Voice over", "Motion graphics"],
+    "knowsAbout": ["Operations management", "SOP design", "Short-term rentals", "Executive operations", "Voice over", "Motion graphics"],
     "sameAs": ["https://www.linkedin.com/in/olatunjisomoye", "https://x.com/tunjiiiiiiii"]
   }
   </script>
 </head>
 <body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav" id="top">
     <div class="wrap nav__inner">
-      <a href="#top" class="logo">Tunji<span>.</span></a>
-      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-        <span></span><span></span>
-      </button>
-      <nav id="menu" class="nav__menu" aria-label="Main">
-        <a href="#services">Services</a>
-        <a href="#results">Results</a>
-        <a href="#experience">Experience</a>
-        <a href="#toolkit">Toolkit</a>
-        <a href="#contact" class="btn btn--sm">Let's talk</a>
+      <a href="#top" class="logo" aria-label="Olatunji Somoye home">Tunji<span>.</span></a>
+      <div class="nav__controls">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span>
+        </button>
+      </div>
+      <nav id="menu" class="nav__menu" aria-label="Primary">
+        <a href="#work" data-nav="work">Case Studies</a>
+        <a href="#services" data-nav="services">Services</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#voice" data-nav="voice">Voice &amp; Motion</a>
+        <a href="#toolkit" data-nav="toolkit">Toolkit</a>
+        <button type="button" class="nav__print" data-print-resume>Resume PDF</button>
+        <a href="#contact" class="btn btn--sm">Book a call</a>
       </nav>
     </div>
   </header>
@@ -66,102 +81,200 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero">
-      <div class="glow" aria-hidden="true"></div>
-      <div class="wrap hero__inner">
-        <div class="hero__text reveal">
-          <p class="kicker"><span class="dot"></span>Remote · Lagos (GMT+1) · Works US Eastern &amp; UK/EU hours</p>
-          <h1>I build the systems <em>teams run on.</em></h1>
-          <p class="lead">I'm Olatunji Somoye, Tunji for short. I'm a remote operations manager with 7+ years building and running operations, from founding team to COO, and I lead teams and vendor networks to measurable results.</p>
-          <div class="cta">
-            <a href="#contact" class="btn">Work with me</a>
-            <a href="#experience" class="btn btn--ghost">See my experience</a>
-          </div>
-        </div>
-        <div class="hero__photo reveal">
-          <!-- [EDIT] Swap assets/profile.png for your own photo (portrait, ~800×1000) -->
-          <img src="assets/profile.png" alt="Portrait of Olatunji Somoye" width="800" height="1000">
-          <ul class="tagcloud" aria-label="Strengths">
-            <li class="badge b1"><span aria-hidden="true">🏨</span> Hospitality guru</li>
-            <li class="badge b2"><span aria-hidden="true">🎙️</span> Voice over · 5+ yrs</li>
-            <li class="badge b3"><span aria-hidden="true">💬</span> Superb communication</li>
-            <li class="badge b4"><span aria-hidden="true">📈</span> Investor relations</li>
-            <li class="badge b5"><span aria-hidden="true">🤝</span> Precise customer relations</li>
-            <li class="badge b6"><span aria-hidden="true">🧭</span> SOP &amp; systems builder</li>
-            <li class="badge b7"><span aria-hidden="true">👥</span> Team &amp; vendor leadership</li>
-            <li class="badge b8"><span aria-hidden="true">🌍</span> US &amp; UK/EU hours</li>
-          </ul>
-        </div>
-      </div>
       <div class="wrap">
-        <dl class="stats reveal">
-          <div><dt>7+</dt><dd>Years in operations</dd></div>
-          <div><dt>35+</dt><dd>Properties managed</dd></div>
-          <div><dt>COO</dt><dd>Founding team to C-suite</dd></div>
-          <div><dt>5+</dt><dd>Years in voice over</dd></div>
+        <div class="hero__grid">
+          <div class="hero__copy reveal">
+            <div class="status-pill">
+              <span class="dot" aria-hidden="true"></span>
+              <span>Open to remote full-time &amp; contract roles</span>
+            </div>
+            <h1>I build the systems <em>teams run on.</em></h1>
+            <p class="lead">
+              I'm <strong>Olatunji Somoye</strong> (Tunji) — a remote operations manager with 7+ years scaling service and hospitality businesses from founding team to COO. I turn messy workflows into documented SOPs, accountable vendor networks, and measurable outcomes.
+            </p>
+
+            <div class="cta">
+              <a href="#contact" class="btn">
+                Book a 15-min intro call
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#work" class="btn btn--ghost">View case studies</a>
+            </div>
+
+            <!-- Live Timezone Overlap Bar -->
+            <div class="tz-bar" aria-label="Working hours and live timezone comparison">
+              <div class="tz-bar__head">
+                <span class="mono-label">LIVE TIMEZONE OVERLAP</span>
+                <span class="tz-bar__status" id="tz-status">Working US Eastern &amp; UK/EU hours</span>
+              </div>
+              <div class="tz-bar__clocks">
+                <div>
+                  <span class="tz-city">Lagos (Base)</span>
+                  <time class="tz-time" id="clock-lagos">--:--</time>
+                </div>
+                <div>
+                  <span class="tz-city">London (UK)</span>
+                  <time class="tz-time" id="clock-london">--:--</time>
+                </div>
+                <div>
+                  <span class="tz-city">New York (ET)</span>
+                  <time class="tz-time" id="clock-ny">--:--</time>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero__portrait reveal">
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Olatunji Somoye"
+                width="877"
+                height="1024"
+                loading="eager"
+                fetchpriority="high"
+              >
+            </div>
+            <figcaption class="portrait-meta">
+              <div>
+                <span class="mono-label">ROLE TRACK</span>
+                <strong>Founding Team → COO</strong>
+              </div>
+              <div>
+                <span class="mono-label">LOCATION</span>
+                <strong>Lagos · Remote Global</strong>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <dl class="metrics-strip reveal" aria-label="Career highlights">
+          <div>
+            <dt data-count="7+">7+</dt>
+            <dd>Years building &amp; running operations</dd>
+          </div>
+          <div>
+            <dt data-count="35+">35+</dt>
+            <dd>Properties &amp; vendor networks managed</dd>
+          </div>
+          <div>
+            <dt>COO</dt>
+            <dd>Grew from founding team to C-suite</dd>
+          </div>
+          <div>
+            <dt data-count="40%">−40%</dt>
+            <dd>Fastest booking issue resolution drop</dd>
+          </div>
         </dl>
       </div>
-      <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>Operations leadership</span><span>SOP design</span><span>Investor relations</span><span>Guest experience</span><span>Vendor management</span><span>Customer success</span><span>Executive support</span><span>Inventory &amp; asset tracking</span><span>Google Workspace</span><span>Voice over</span><span>AI motion graphics</span><span>Operations leadership</span><span>SOP design</span><span>Investor relations</span><span>Guest experience</span><span>Vendor management</span><span>Customer success</span><span>Executive support</span><span>Inventory &amp; asset tracking</span><span>Google Workspace</span><span>Voice over</span><span>AI motion graphics</span></div></div>
     </section>
 
-    <!-- SERVICES -->
-    <section id="services" class="section section--alt">
+    <!-- CASE STUDIES (Interactive) -->
+    <section id="work" class="section section--alt">
       <div class="wrap">
-        <div class="head reveal">
-          <p class="eyebrow">Services</p>
-          <h2>How I can help</h2>
+        <div class="section-head reveal">
+          <p class="eyebrow">01 // Selected Case Studies</p>
+          <h2>Systems that show up <em>in the numbers.</em></h2>
+          <p class="sub">Click any engagement to inspect the bottleneck, the operating system built, and the measured outcome.</p>
         </div>
-        <div class="grid grid--3">
-          <article class="card reveal">
-            <span class="card__num">01</span>
-            <h3>Operations Management</h3>
-            <p>I design and run the operations behind hospitality and service businesses, and lead the people and vendors who deliver them.</p>
-            <ul class="ticks">
-              <li>SOP design, workflow &amp; journey mapping</li>
-              <li>Booking-to-checkout &amp; guest experience</li>
-              <li>Inventory, asset tracking &amp; root-cause analysis</li>
-              <li>Multi-department teams, vendor SLAs &amp; budgets</li>
-            </ul>
+
+        <div class="cases">
+          <article class="case-card reveal" data-case="lshomes">
+            <div class="case-card__top">
+              <span class="mono-tag">LSHOMES NG · GENERAL MANAGER</span>
+              <span class="case-card__period">2025 – 2026</span>
+            </div>
+            <div class="case-card__metrics">
+              <div><strong>+20%</strong><span>Guest satisfaction</span></div>
+              <div><strong>−40%</strong><span>Resolution time</span></div>
+              <div><strong>−15%</strong><span>Maintenance cost</span></div>
+            </div>
+            <h3>Standardizing luxury short-term rental operations across 10 properties</h3>
+            <p>Replaced ad-hoc guest handling and reactive repairs with an end-to-end booking-to-checkout SOP, Slack triage escalation, and a central asset &amp; vendor ledger.</p>
+            <button type="button" class="case-trigger" data-open-case="lshomes">
+              Read system breakdown
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
           </article>
-          <article class="card reveal">
-            <span class="card__num">02</span>
-            <h3>Admin Operations</h3>
-            <p>Operations support for CEOs and leadership teams across time zones. I build the operating rhythm, not just the to-do list.</p>
-            <ul class="ticks">
-              <li>Operations hubs, sync cadences &amp; routing systems</li>
-              <li>Investor &amp; stakeholder documents</li>
-              <li>Research briefs for executive decisions</li>
-              <li>Meeting notes, action lists &amp; follow-up to close</li>
-            </ul>
+
+          <article class="case-card reveal" data-case="shortlets">
+            <div class="case-card__top">
+              <span class="mono-tag">SHORTLETS.NG · FOUNDING TEAM → COO</span>
+              <span class="case-card__period">2018 – 2025</span>
+            </div>
+            <div class="case-card__metrics">
+              <div><strong>+25%</strong><span>Occupancy cycles</span></div>
+              <div><strong>+15%</strong><span>Completed bookings</span></div>
+              <div><strong>+30%</strong><span>Facility reliability</span></div>
+            </div>
+            <h3>Scaling a booking agency from apartment onboarding to 24/7 C-suite operations</h3>
+            <p>Built the turnover tracking system, contractor QA checklists, and round-the-clock sales and customer recovery workflows that powered 7 years of growth.</p>
+            <button type="button" class="case-trigger" data-open-case="shortlets">
+              Read system breakdown
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
           </article>
-          <article class="card reveal">
-            <span class="card__num">03</span>
-            <h3>Voice Over <span class="amp">&amp;</span> Motion</h3>
-            <p>Trained voice over artist (Voice Over Academy), with AI-assisted motion graphics to pair with the voice.</p>
-            <ul class="ticks">
-              <li>Commercials, radio &amp; TV ads</li>
-              <li>Tech startup ads</li>
-              <li>Tech bootcamp ads</li>
-              <li>AI-assisted motion graphics for ads &amp; social</li>
-            </ul>
+
+          <article class="case-card reveal" data-case="bluealligator">
+            <div class="case-card__top">
+              <span class="mono-tag">BLUE ALLIGATOR ACQUISITION CORP. (US) · ADMIN OPS</span>
+              <span class="case-card__period">2026 · REMOTE</span>
+            </div>
+            <div class="case-card__metrics">
+              <div><strong>1 Hub</strong><span>Master Ops System</span></div>
+              <div><strong>6 PPMs</strong><span>Standardized docs</span></div>
+              <div><strong>US ET</strong><span>Cross-timezone sync</span></div>
+            </div>
+            <h3>Building an executive Master Operations Hub for a US acquisition firm</h3>
+            <p>Placed via Magic Inc. to unify executive communications, standardize inbox routing and daily syncs, format six portfolio PPMs, and deliver CEO research briefs.</p>
+            <button type="button" class="case-trigger" data-open-case="bluealligator">
+              Read system breakdown
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- RESULTS -->
-    <section id="results" class="section">
+    <!-- SERVICES (Focused Executive Ops) -->
+    <section id="services" class="section">
       <div class="wrap">
-        <div class="head reveal">
-          <p class="eyebrow">Results</p>
-          <h2>Systems that show up <em>in the numbers.</em></h2>
+        <div class="section-head reveal">
+          <p class="eyebrow">02 // How I Help</p>
+          <h2>Two ways teams <em>bring me in.</em></h2>
+          <p class="sub">Whether you need someone to own daily operational delivery or build the executive rhythm behind a founder.</p>
         </div>
-        <div class="results">
-          <div class="result reveal"><strong>+20%</strong><p>Guest satisfaction, after standardising the booking-to-checkout workflow</p><span>LSHomes NG</span></div>
-          <div class="result reveal"><strong>−40%</strong><p>Booking issue resolution time, with Slack and Google Forms escalation channels</p><span>LSHomes NG</span></div>
-          <div class="result reveal"><strong>−15%</strong><p>Maintenance costs, by managing budgets and the vendor network</p><span>LSHomes NG</span></div>
-          <div class="result reveal"><strong>+25%</strong><p>Faster occupancy cycles, from a real-time turnover tracker</p><span>Shortlets.ng</span></div>
-          <div class="result reveal"><strong>+15%</strong><p>Completed bookings, by running sales and customer operations 24/7</p><span>Shortlets.ng</span></div>
-          <div class="result reveal"><strong>+30%</strong><p>Facility reliability, using contractor QA checklists</p><span>Shortlets.ng</span></div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-card__head">
+              <span class="mono-index">01</span>
+              <span class="mono-tag">FRACTIONAL OR FULL-TIME</span>
+            </div>
+            <h3>Operations Management</h3>
+            <p>I design and run the day-to-day engine behind hospitality, real estate, and service businesses — owning teams, vendor SLAs, and customer outcomes.</p>
+            <ul class="checklist">
+              <li>End-to-end SOP design, workflow &amp; customer journey mapping</li>
+              <li>Booking-to-checkout standards &amp; 24/7 escalation channels</li>
+              <li>Digital inventory, asset tracking &amp; root-cause maintenance QA</li>
+              <li>Multi-department team leadership, vendor budgets &amp; reporting</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__head">
+              <span class="mono-index">02</span>
+              <span class="mono-tag">US EASTERN &amp; UK/EU HOURS</span>
+            </div>
+            <h3>Executive &amp; Admin Operations</h3>
+            <p>High-trust operational leverage for CEOs and leadership teams. I build the operating cadence and documentation — not just a reactive to-do list.</p>
+            <ul class="checklist">
+              <li>Master Operations Hubs, daily sync cadences &amp; inbox routing</li>
+              <li>Investor, board &amp; Private Placement Memorandum formatting</li>
+              <li>Structured market &amp; strategic research briefs for CEO decisions</li>
+              <li>Meeting capture, owner-assigned action lists &amp; follow-through to close</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
@@ -169,76 +282,86 @@
     <!-- EXPERIENCE -->
     <section id="experience" class="section section--alt">
       <div class="wrap">
-        <div class="head reveal">
-          <p class="eyebrow">Experience</p>
-          <h2>Where I've worked</h2>
+        <div class="section-head reveal">
+          <p class="eyebrow">03 // Experience</p>
+          <h2>Where I've built <em>and led.</em></h2>
         </div>
+
         <ol class="timeline">
           <li class="reveal">
-            <span class="timeline__date">Aug 2026 – Oct 2026</span>
-            <div>
-              <h3>Administrative Operations (Contract)</h3>
-              <p class="timeline__org">Magic Inc., placed with Blue Alligator Acquisition Corporation (US) · Remote</p>
-              <ul class="ticks ticks--plain">
-                <li>Built the client's Master Operations Hub: communication logs, daily sync schedules and standardised inbox routing across time zones.</li>
+            <div class="timeline__meta">
+              <span class="timeline__date">Aug 2026 – Oct 2026</span>
+              <span class="timeline__loc">Remote · US Eastern</span>
+            </div>
+            <div class="timeline__body">
+              <h3>Administrative Operations <span class="role-badge">Contract</span></h3>
+              <p class="timeline__org">Magic Inc., placed with Blue Alligator Acquisition Corporation (US)</p>
+              <ul class="bullets">
+                <li>Built the Master Operations Hub: communication logs, daily sync schedules, and standardized inbox routing across time zones.</li>
                 <li>Drafted and formatted Private Placement Memorandums for six portfolio companies from a single master template.</li>
                 <li>Researched a placement agent directory and corporate bond strategy brief for the CEO.</li>
               </ul>
             </div>
           </li>
+
           <li class="reveal">
-            <span class="timeline__date">Mar 2026 – Jul 2026</span>
-            <div>
-              <h3>Operations Manager (Project)</h3>
-              <p class="timeline__org">MUT Dynamic Farms, agribusiness · Lagos</p>
-              <ul class="ticks ticks--plain">
-                <li>Audited on-site logistics and set up digital inventory and crop-and-finance tracking.</li>
-                <li>Wrote B2B sales proposals and cold email campaigns to supermarket buyers and aggregators.</li>
+            <div class="timeline__meta">
+              <span class="timeline__date">Mar 2026 – Jul 2026</span>
+              <span class="timeline__loc">Lagos · Project</span>
+            </div>
+            <div class="timeline__body">
+              <h3>Operations Manager <span class="role-badge">Project</span></h3>
+              <p class="timeline__org">MUT Dynamic Farms, Agribusiness</p>
+              <ul class="bullets">
+                <li>Audited on-site logistics and implemented digital inventory, crop-cycle, and finance tracking.</li>
+                <li>Authored B2B sales proposals and outbound email campaigns targeting supermarket buyers and aggregators.</li>
               </ul>
             </div>
           </li>
+
           <li class="reveal">
-            <span class="timeline__date">Jul 2025 – May 2026</span>
-            <div>
+            <div class="timeline__meta">
+              <span class="timeline__date">Jul 2025 – May 2026</span>
+              <span class="timeline__loc">Lagos · Full-Time</span>
+            </div>
+            <div class="timeline__body">
               <h3>General Manager</h3>
-              <p class="timeline__org">LSHomes NG, luxury short-term rentals · Lagos</p>
-              <ul class="ticks ticks--plain">
-                <li>Led the operations team for a luxury short-let portfolio of about 10 properties.</li>
-                <li>Raised guest satisfaction by 20%, cut issue resolution time by 40% and maintenance costs by 15%.</li>
-                <li>Built a central inventory and asset-tracking system, and helped build the company website.</li>
+              <p class="timeline__org">LSHomes NG, Luxury Short-Term Rentals</p>
+              <ul class="bullets">
+                <li>Led full operations for a ~10-property luxury short-let portfolio, lifting guest satisfaction +20% and cutting resolution time 40%.</li>
+                <li>Reduced maintenance spend by 15% via vendor SLA enforcement and a centralized inventory/asset tracker.</li>
+                <li>Contributed directly to building and launching the company website.</li>
               </ul>
             </div>
           </li>
+
           <li class="reveal">
-            <span class="timeline__date">2018 – 2025</span>
-            <div>
+            <div class="timeline__meta">
+              <span class="timeline__date">2018 – 2025</span>
+              <span class="timeline__loc">Lagos · 7 Years</span>
+            </div>
+            <div class="timeline__body">
               <h3>Founding Team Member → Chief Operating Officer</h3>
-              <p class="timeline__org">Shortlets.ng, short-term rental booking agency · Lagos</p>
-              <ul class="ticks ticks--plain">
-                <li><b>COO / Head of Marketing (2024–25):</b> 25% faster occupancy cycles and 15% more completed bookings; turned guest feedback into SOPs.</li>
-                <li><b>Facility &amp; Personnel Manager (2023–24):</b> 30% better facility reliability through contractor QA and digital maintenance logs.</li>
-                <li><b>Customer Success (2022–23):</b> guest relations, changes, refunds and service recovery.</li>
-                <li><b>Founding team (2018–22):</b> sourced and onboarded apartments and helped turn the business into a booking agency.</li>
+              <p class="timeline__org">Shortlets.ng, Short-Term Rental Booking Agency</p>
+              <ul class="bullets">
+                <li><strong>COO &amp; Head of Marketing (2024–25):</strong> Drove 25% faster occupancy cycles and 15% more completed bookings; converted guest feedback into repeatable SOPs.</li>
+                <li><strong>Facility &amp; Personnel Manager (2023–24):</strong> Improved facility reliability 30% through contractor QA checklists and digital maintenance logs.</li>
+                <li><strong>Customer Success (2022–23):</strong> Owned guest relations, booking modifications, refunds, and service recovery.</li>
+                <li><strong>Founding Team (2018–22):</strong> Sourced and onboarded apartment inventory and helped evolve the venture into a full booking agency.</li>
               </ul>
             </div>
           </li>
+
           <li class="reveal">
-            <span class="timeline__date">Apr 2022 – Mar 2023</span>
-            <div>
+            <div class="timeline__meta">
+              <span class="timeline__date">Apr 2022 – Mar 2023</span>
+              <span class="timeline__loc">Online Education</span>
+            </div>
+            <div class="timeline__body">
               <h3>Content Developer &amp; Marketing</h3>
-              <p class="timeline__org">Cinfores Limited, online education</p>
-              <ul class="ticks ticks--plain">
-                <li>Turned technical biology topics into clear, step-by-step online lessons, and helped market the courses.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="reveal">
-            <span class="timeline__date">5+ years</span>
-            <div>
-              <h3>Voice Over Artist &amp; Motion Graphics</h3>
-              <p class="timeline__org">Freelance</p>
-              <ul class="ticks ticks--plain">
-                <li>Commercials, radio and TV ads, tech startup and tech bootcamp ads, with AI-assisted motion graphics.</li>
+              <p class="timeline__org">Cinfores Limited</p>
+              <ul class="bullets">
+                <li>Translated technical biology curricula into clear, step-by-step online lessons and supported course marketing.</li>
               </ul>
             </div>
           </li>
@@ -246,86 +369,249 @@
       </div>
     </section>
 
-    <!-- TOOLKIT -->
-    <section id="toolkit" class="section">
+    <!-- VOICE OVER & MOTION STUDIO (Dedicated Band) -->
+    <section id="voice" class="section">
       <div class="wrap">
-        <div class="head reveal">
-          <p class="eyebrow">Toolkit</p>
-          <h2>The stack I <em>run on.</em></h2>
-          <p class="sub">From AI copilots to audio gear: the tools I use to run operations, support leadership and produce content.</p>
+        <div class="voice-layout">
+          <div class="voice-intro reveal">
+            <p class="eyebrow">04 // Creative Studio</p>
+            <h2>Voice Over &amp; <em>Motion Graphics.</em></h2>
+            <p class="sub">
+              Alongside operations, I have 5+ years as a trained voice over artist (Voice Over Academy, 2023) with a treated home mic &amp; mixer setup — paired with AI-assisted motion graphics (Remotion &amp; CapCut) for commercials, tech startups, and bootcamps.
+            </p>
+            <ul class="voice-specs">
+              <li><span>Delivery</span><strong>Broadcast-ready WAV / MP3</strong></li>
+              <li><span>Formats</span><strong>Radio, TV, Tech Startup &amp; Bootcamp Ads</strong></li>
+              <li><span>Pairing</span><strong>Voice + Custom Motion Graphics</strong></li>
+            </ul>
+            <a href="mailto:somoyeolatunji@gmail.com?subject=Voice%20Over%20%2F%20Motion%20Inquiry" class="btn btn--ghost btn--sm">Request a custom audition</a>
+          </div>
+
+          <div class="reel-list reveal" aria-label="Voice over demo reel">
+            <article class="reel-track" data-src="assets/audio/promo.mp3">
+              <button type="button" class="reel-play" aria-label="Play Commercial Promo demo">
+                <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+              <div class="reel-info">
+                <div class="reel-top">
+                  <span class="mono-tag">COMMERCIAL · PROMO READ</span>
+                  <span class="reel-time">0:16</span>
+                </div>
+                <h3>Energetic brand &amp; broadcast promo read</h3>
+                <div class="reel-bar" aria-hidden="true"><span class="reel-progress"></span></div>
+                <p class="reel-note" aria-live="polite"></p>
+              </div>
+            </article>
+
+            <article class="reel-track" data-src="assets/audio/explainer.mp3">
+              <button type="button" class="reel-play" aria-label="Play Explainer Read demo">
+                <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+              <div class="reel-info">
+                <div class="reel-top">
+                  <span class="mono-tag">EXPLAINER · TECH &amp; PRODUCT</span>
+                  <span class="reel-time">0:21</span>
+                </div>
+                <h3>Clear, authoritative explainer narration</h3>
+                <div class="reel-bar" aria-hidden="true"><span class="reel-progress"></span></div>
+                <p class="reel-note" aria-live="polite"></p>
+              </div>
+            </article>
+
+            <article class="reel-video">
+              <div class="reel-top">
+                <span class="mono-tag">VIDEO AD · VOICED BY TUNJI</span>
+                <span class="reel-time">MP4</span>
+              </div>
+              <h3>Framer Bootcamp Ad</h3>
+              <video
+                id="vo-video"
+                src="assets/audio/framer-bootcamp.mp4"
+                controls
+                playsinline
+                preload="metadata"
+              ></video>
+            </article>
+          </div>
         </div>
-        <div class="toolgrid">
-          <article class="toolgroup reveal">
-            <div class="toolgroup__head"><span class="toolgroup__icon" aria-hidden="true">✦</span><div><h3>AI &amp; automation</h3><p>AI copilots for research, drafting, analysis and content.</p></div></div>
-            <ul class="tools"><li><i style="--c:#d97757">C</i>Claude</li><li><i style="--c:#10a37f">C</i>ChatGPT</li><li><i style="--c:#4f8bf9">G</i>Gemini</li><li><i style="--c:#20b8cd">P</i>Perplexity</li><li><i style="--c:#8ab4f8">N</i>NotebookLM</li><li><i style="--c:#ff4f00">Z</i>Zapier</li></ul>
+      </div>
+    </section>
+
+    <!-- CURATED TOOLKIT -->
+    <section id="toolkit" class="section section--alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">05 // Operational Stack</p>
+          <h2>The tools I <em>build with.</em></h2>
+          <p class="sub">Curated to the core platforms I use daily to run operations, automate workflows, and ship creative assets.</p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card reveal">
+            <span class="mono-tag">OPS &amp; DOCUMENTATION</span>
+            <h3>SOPs, trackers &amp; team alignment</h3>
+            <ul class="stack-pills">
+              <li>Notion</li>
+              <li>Google Workspace</li>
+              <li>Airtable</li>
+              <li>Asana</li>
+              <li>ClickUp</li>
+              <li>Monday.com</li>
+            </ul>
           </article>
-          <article class="toolgroup reveal">
-            <div class="toolgroup__head"><span class="toolgroup__icon" aria-hidden="true">▦</span><div><h3>Productivity &amp; docs</h3><p>Where the SOPs, trackers and reports live.</p></div></div>
-            <ul class="tools"><li><i style="--c:#0f9d58">G</i>Google Sheets</li><li><i style="--c:#4285f4">G</i>Google Docs</li><li><i style="--c:#7248b9">G</i>Google Forms</li><li><i style="--c:#fbbc04">G</i>Google Drive</li><li><i style="--c:#1d6f42">M</i>Microsoft Excel</li><li><i style="--c:#2b579a">M</i>Microsoft Word</li><li><i style="--c:#d24726">P</i>PowerPoint</li><li><i style="--c:#e6e6e6">N</i>Notion</li></ul>
+
+          <article class="stack-card reveal">
+            <span class="mono-tag">AI &amp; AUTOMATION</span>
+            <h3>Research, drafting &amp; routing</h3>
+            <ul class="stack-pills">
+              <li>Claude</li>
+              <li>ChatGPT</li>
+              <li>Gemini</li>
+              <li>Perplexity</li>
+              <li>NotebookLM</li>
+              <li>Zapier</li>
+            </ul>
           </article>
-          <article class="toolgroup reveal">
-            <div class="toolgroup__head"><span class="toolgroup__icon" aria-hidden="true">◎</span><div><h3>Project management</h3><p>Keeping teams, tasks and timelines on track.</p></div></div>
-            <ul class="tools"><li><i style="--c:#f06a6a">A</i>Asana</li><li><i style="--c:#0079bf">T</i>Trello</li><li><i style="--c:#7b68ee">C</i>ClickUp</li><li><i style="--c:#ff3d57">M</i>Monday.com</li><li><i style="--c:#fcb400">A</i>Airtable</li></ul>
+
+          <article class="stack-card reveal">
+            <span class="mono-tag">COMMS &amp; HOSPITALITY</span>
+            <h3>Cross-timezone &amp; guest systems</h3>
+            <ul class="stack-pills">
+              <li>Slack</li>
+              <li>Calendly</li>
+              <li>HubSpot</li>
+              <li>Airbnb &amp; Booking.com</li>
+              <li>Deel</li>
+              <li>QuickBooks</li>
+            </ul>
           </article>
-          <article class="toolgroup reveal">
-            <div class="toolgroup__head"><span class="toolgroup__icon" aria-hidden="true">◐</span><div><h3>Communication</h3><p>Running teams and clients across time zones.</p></div></div>
-            <ul class="tools"><li><i style="--c:#e01e5a">S</i>Slack</li><li><i style="--c:#6264a7">M</i>Microsoft Teams</li><li><i style="--c:#00897b">G</i>Google Meet</li><li><i style="--c:#2d8cff">Z</i>Zoom</li><li><i style="--c:#25d366">W</i>WhatsApp Business</li><li><i style="--c:#29a9eb">T</i>Telegram</li><li><i style="--c:#006bff">C</i>Calendly</li></ul>
-          </article>
-          <article class="toolgroup reveal">
-            <div class="toolgroup__head"><span class="toolgroup__icon" aria-hidden="true">⌂</span><div><h3>Hospitality &amp; business</h3><p>Bookings, guests, payments and people.</p></div></div>
-            <ul class="tools"><li><i style="--c:#ff5a5f">A</i>Airbnb</li><li><i style="--c:#0a6dd8">B</i>Booking.com</li><li><i style="--c:#e8b65a">C</i>CRM &amp; booking systems</li><li><i style="--c:#5b8cff">D</i>Deel</li><li><i style="--c:#ff7a59">H</i>HubSpot</li><li><i style="--c:#2ca01c">Q</i>QuickBooks</li></ul>
-          </article>
-          <article class="toolgroup reveal">
-            <div class="toolgroup__head"><span class="toolgroup__icon" aria-hidden="true">♫</span><div><h3>Creative &amp; audio</h3><p>Voice over, motion and design production.</p></div></div>
-            <ul class="tools"><li><i style="--c:#00c4cc">C</i>Canva</li><li><i style="--c:#0b84f3">R</i>Remotion</li><li><i style="--c:#e6e6e6">C</i>CapCut</li><li><i style="--c:#9999ff">A</i>Adobe Audition</li><li><i style="--c:#f0a520">A</i>Audacity</li><li><i style="--c:#e8b65a">A</i>Audio mixer &amp; mic setup</li><li><i style="--c:#bbbbbb">E</i>ElevenLabs</li></ul>
+
+          <article class="stack-card reveal">
+            <span class="mono-tag">AUDIO &amp; MOTION</span>
+            <h3>Voice production &amp; video ads</h3>
+            <ul class="stack-pills">
+              <li>Adobe Audition</li>
+              <li>Remotion</li>
+              <li>CapCut</li>
+              <li>ElevenLabs</li>
+              <li>Canva</li>
+              <li>Pro Mixer &amp; Mic Rig</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
     <!-- CREDENTIALS -->
-    <section id="credentials" class="section section--alt">
-      <div class="wrap split">
+    <section id="credentials" class="section">
+      <div class="wrap creds-layout">
         <div class="reveal">
-          <p class="eyebrow">Credentials</p>
-          <h2>Education &amp; training</h2>
+          <p class="eyebrow">06 // Credentials</p>
+          <h2>Education &amp; <em>training.</em></h2>
         </div>
-        <div class="reveal">
-          <ul class="creds">
-            <li><strong>B.Sc. Biochemistry</strong><span>University of Lagos · 2021</span></li>
-            <li><strong>Leadership &amp; Team Mentoring Skills Training</strong><span>Money in Minutes · 2026</span></li>
-            <li><strong>Voiceover Professional Bootcamp</strong><span>Voice Over Academy · 2023</span></li>
-          </ul>
-        </div>
+        <ul class="creds-list reveal">
+          <li>
+            <div>
+              <strong>Leadership &amp; Team Mentoring Skills Training</strong>
+              <span>Money in Minutes</span>
+            </div>
+            <span class="mono-year">2026</span>
+          </li>
+          <li>
+            <div>
+              <strong>Voiceover Professional Bootcamp</strong>
+              <span>Voice Over Academy</span>
+            </div>
+            <span class="mono-year">2023</span>
+          </li>
+          <li>
+            <div>
+              <strong>B.Sc. Biochemistry</strong>
+              <span>University of Lagos</span>
+            </div>
+            <span class="mono-year">2021</span>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section">
-      <div class="wrap">
-        <div class="contact reveal">
-          <p class="eyebrow">Contact</p>
-          <h2>Need operations that run <em>without you chasing them?</em></h2>
-          <p>Tell me about your business, your team or your script. I work US Eastern and UK/EU hours and usually reply within a day.</p>
-          <div class="cta cta--center cta--chips">
-            <a class="chip" href="mailto:somoyeolatunji@gmail.com?subject=Hello%20Tunji"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Email</a>
-            <a class="chip" href="https://wa.me/2347085289393?text=Hi%20Tunji%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
-            <a class="chip" href="https://www.linkedin.com/in/olatunjisomoye" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zm7 0h3.8v1.7h.1a4.2 4.2 0 0 1 3.8-2c4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg>LinkedIn</a>
+    <!--
+      TESTIMONIALS TEMPLATE (Uncomment when you have 2-3 real quotes)
+      <section id="testimonials" class="section section--alt">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">07 // Endorsements</p>
+            <h2>What founders say.</h2>
           </div>
-          <p class="contact__links">
-            <a href="mailto:somoyeolatunji@gmail.com">somoyeolatunji@gmail.com</a> ·
-            <a href="tel:+2347085289393">+234 708 528 9393</a> ·
-            <a href="https://x.com/tunjiiiiiiii" target="_blank" rel="noopener">@tunjiiiiiiii on X</a>
+          <div class="services-grid">
+            <blockquote class="service-card">
+              <p>"Quote from founder or CEO here..."</p>
+              <footer class="mono-tag">NAME · TITLE, COMPANY</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    -->
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--alt">
+      <div class="wrap">
+        <div class="contact-box reveal">
+          <p class="eyebrow">07 // Contact</p>
+          <h2>Need operations that run <em>without you chasing them?</em></h2>
+          <p class="sub">
+            Tell me about your team, your bottleneck, or your script. I work US Eastern and UK/EU hours and reply within one business day.
           </p>
+
+          <div class="contact-actions">
+            <!-- Replace href with your Calendly link when ready -->
+            <a class="btn" href="mailto:somoyeolatunji@gmail.com?subject=Intro%20Call%20%E2%80%94%20Remote%20Operations">
+              Book a 15-min intro call
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn--ghost" id="copy-email" data-email="somoyeolatunji@gmail.com">
+              Copy somoyeolatunji@gmail.com
+            </button>
+          </div>
+
+          <div class="contact-chips">
+            <a class="chip" href="https://wa.me/2347085289393?text=Hi%20Tunji%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="chip" href="https://www.linkedin.com/in/olatunjisomoye" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="chip" href="https://x.com/tunjiiiiiiii" target="_blank" rel="noopener">@tunjiiiiiiii on X</a>
+            <a class="chip" href="tel:+2347085289393">+234 708 528 9393</a>
+            <button type="button" class="chip chip--btn" data-print-resume>Save Resume (PDF)</button>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="wrap">© <span id="year">2026</span> Olatunji Somoye · Lagos, Nigeria</div>
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> Olatunji Somoye</span>
+      <span class="mono-label">LAGOS, NG · US EASTERN &amp; UK/EU HOURS</span>
+    </div>
   </footer>
 
-  <script src="js/main.js?v=8" defer></script>
+  <!-- CASE STUDY MODAL -->
+  <dialog class="case-modal" id="case-modal" aria-labelledby="modal-title">
+    <div class="case-modal__inner">
+      <div class="case-modal__header">
+        <span class="mono-tag" id="modal-tag">CASE STUDY</span>
+        <button type="button" class="case-modal__close" id="modal-close" aria-label="Close case study">✕</button>
+      </div>
+      <h2 id="modal-title"></h2>
+      <div class="case-modal__metrics" id="modal-metrics"></div>
+      <div class="case-modal__body" id="modal-body"></div>
+      <div class="case-modal__footer">
+        <div class="stack-pills" id="modal-tools"></div>
+        <a href="#contact" class="btn btn--sm" id="modal-cta">Discuss a similar system</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
