@@ -50,4 +50,36 @@ audios.forEach((audio) => {
   audio.addEventListener("ended", () => card.classList.remove("is-playing"));
 });
 
+// Spotlight that follows the cursor on cards
+document.querySelectorAll(".card, .result").forEach((el) => {
+  el.addEventListener("pointermove", (e) => {
+    const r = el.getBoundingClientRect();
+    el.style.setProperty("--mx", `${e.clientX - r.left}px`);
+    el.style.setProperty("--my", `${e.clientY - r.top}px`);
+  });
+});
+
+// Count up the numbers in Results when they scroll into view
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if ("IntersectionObserver" in window && !reduce) {
+  const cio = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      cio.unobserve(entry.target);
+      const el = entry.target;
+      const m = el.textContent.match(/^([^0-9]*)(\d+)(.*)$/);
+      if (!m) return;
+      const [, pre, num, post] = m;
+      const end = +num, start = performance.now(), dur = 1400;
+      const tick = (t) => {
+        const p = Math.min((t - start) / dur, 1);
+        el.textContent = pre + Math.round(end * (1 - Math.pow(1 - p, 3))) + post;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }, { threshold: 0.6 });
+  document.querySelectorAll(".result strong, .stats dt").forEach((el) => cio.observe(el));
+}
+
 document.getElementById("year").textContent = new Date().getFullYear();

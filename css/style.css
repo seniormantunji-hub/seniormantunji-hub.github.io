@@ -104,16 +104,7 @@ p { margin: 0 0 1em; }
 .hero__photo { position: relative; max-width: 400px; width: 100%; justify-self: center; }
 .hero__photo::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1px solid var(--gold); border-radius: 28px; opacity: .6; }
 .hero__photo img { position: relative; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; background: var(--surface); }
-.badge {
-  position: absolute; font-weight: 600; font-size: .88rem; padding: .6em 1em; border-radius: 12px;
-  background: rgba(22, 26, 35, .9); border: 1px solid var(--line); backdrop-filter: blur(8px);
-  box-shadow: 0 18px 40px -16px rgba(0, 0, 0, .7); animation: bob 6s ease-in-out infinite;
-}
-.badge--a { top: 12%; left: -6%; }
-.badge--b { bottom: 10%; right: -8%; animation-delay: -3s; }
-@keyframes bob { 50% { transform: translateY(-10px); } }
-@media (max-width: 480px) { .badge--a { left: 0; } .badge--b { right: 0; } }
-@media (min-width: 920px) { .hero__inner { grid-template-columns: 1.3fr .7fr; } }
+@media (min-width: 920px) { .hero__inner { grid-template-columns: 1.15fr .85fr; } .hero__photo { justify-self: start; margin-left: 12%; } }
 
 .stats {
   display: grid; grid-template-columns: repeat(2, 1fr); margin: clamp(3rem, 7vw, 5rem) 0 0;
@@ -224,3 +215,96 @@ p { margin: 0 0 1em; }
 .creds { list-style: none; padding: 0; margin: 1.5rem 0 0; border-top: 1px solid var(--line); }
 .creds li { display: grid; gap: .2rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
 .creds span { color: var(--muted); font-size: .9rem; }
+
+
+/* ---------- Texture & atmosphere ---------- */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: 100; pointer-events: none; opacity: .05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none;
+  background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 60% 35%, #000 20%, transparent 75%);
+          mask-image: radial-gradient(ellipse 70% 60% at 60% 35%, #000 20%, transparent 75%);
+}
+.hero::after {
+  content: ""; position: absolute; z-index: -1; width: 520px; height: 520px; bottom: -220px; left: -180px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(94, 128, 255, .14), transparent 65%); pointer-events: none;
+}
+.section { position: relative; }
+.section--alt::before {
+  content: ""; position: absolute; top: -1px; left: 50%; transform: translateX(-50%); width: min(600px, 80%); height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* ---------- Floating tag cloud ---------- */
+.hero__photo { margin-block: 1.5rem; }
+.tagcloud { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; pointer-events: none; }
+.badge {
+  position: absolute; white-space: nowrap; font-weight: 600; font-size: .82rem; padding: .55em .95em; border-radius: 99px;
+  background: rgba(22, 26, 35, .82); border: 1px solid rgba(232, 182, 90, .35); color: var(--text);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 14px 34px -14px rgba(0, 0, 0, .8), inset 0 1px 0 rgba(255, 255, 255, .06);
+  animation: jiggle var(--dur, 6s) ease-in-out infinite; animation-delay: var(--delay, 0s);
+}
+.badge span { margin-right: .2em; }
+@keyframes jiggle {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(3px, -7px) rotate(1.2deg); }
+  50% { transform: translate(-2px, -11px) rotate(-1deg); }
+  75% { transform: translate(-4px, -4px) rotate(.8deg); }
+}
+.b1 { top: 3%;  left: -16%; --dur: 6.2s; }
+.b2 { top: 11%; right: -6%; --dur: 5.4s; --delay: -1.2s; }
+.b3 { top: 27%; left: -22%; --dur: 7s;   --delay: -2.6s; }
+.b4 { top: 37%; right: -9%; --dur: 6.6s; --delay: -.8s; }
+.b5 { top: 53%; left: -24%; --dur: 5.8s; --delay: -3.4s; }
+.b6 { top: 63%; right: -7%; --dur: 7.4s; --delay: -1.9s; }
+.b7 { top: 80%; left: -14%; --dur: 6s;   --delay: -4.1s; }
+.b8 { top: 90%; right: -3%;  --dur: 6.8s; --delay: -2.2s; }
+.b2, .b4, .b6 { border-color: rgba(232, 182, 90, .6); }
+@media (max-width: 919px) {
+  .hero__photo { max-width: 360px; }
+  .b1, .b3, .b5, .b7 { left: -6%; }
+  .b2, .b4, .b6, .b8 { right: -6%; }
+}
+@media (max-width: 480px) {
+  .hero__photo { max-width: 280px; }
+  .badge { font-size: .72rem; padding: .45em .8em; }
+  .b1, .b3, .b5, .b7 { left: -12%; }
+  .b2, .b4, .b6, .b8 { right: -12%; }
+}
+
+/* ---------- Skills marquee ---------- */
+.marquee {
+  margin-top: 3rem; overflow: hidden; border-block: 1px solid var(--line); padding: 1.1rem 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+.marquee__track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
+.marquee__track span { font: 500 1.15rem var(--serif); color: var(--muted); padding: 0 1.6rem; white-space: nowrap; }
+.marquee__track span::after { content: "✦"; color: var(--gold); font-size: .7rem; margin-left: 3.2rem; vertical-align: middle; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* ---------- Spotlight on cards ---------- */
+.card, .result { position: relative; overflow: hidden; }
+.card::after, .result::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(232, 182, 90, .12), transparent 60%);
+}
+.card:hover::after, .result:hover::after { opacity: 1; }
+.card { background: linear-gradient(180deg, #1a1f2a, var(--surface)); }
+.card__num { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(232, 182, 90, .45); font-size: .9rem; }
+.result strong { background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* ---------- Compact contact chips ---------- */
+.cta--chips { gap: .6rem; margin-top: 1.6rem; }
+.chip {
+  display: inline-flex; align-items: center; gap: .5em; padding: .55em 1.05em; border-radius: 99px;
+  font: 500 .9rem var(--sans); text-decoration: none; color: var(--text);
+  background: rgba(255, 255, 255, .04); border: 1px solid var(--line); transition: border-color .2s, color .2s, background .2s;
+}
+.chip svg { width: 16px; height: 16px; color: var(--gold); }
+.chip:hover { border-color: var(--gold); background: rgba(232, 182, 90, .08); }
